@@ -1,0 +1,11 @@
+@import url("../fonts/oswald.css");
+@import url("../fonts/jost.css");
+@import url("../fonts/syne.css");
+@import url("../fonts/bengali.css");
+
+/* Bengali text support */
+.bn,
+[lang="bn"] {
+  font-family: 'Hind Siliguri', 'Jost', sans-serif;
+  line-height: 1.9;
+}

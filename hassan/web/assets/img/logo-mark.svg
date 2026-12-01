@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" fill="none">
+  <!-- Crown of triangles -->
+  <g fill="#F27C1E">
+    <path d="M60 3 L67.5 15 L52.5 15 Z"/>
+    <path d="M43.5 8.5 L51 20.5 L36 20.5 Z"/>
+    <path d="M76.5 8.5 L84 20.5 L69 20.5 Z"/>
+    <path d="M28 16 L35.5 27 L20.5 27 Z"/>
+    <path d="M92 16 L99.5 27 L84.5 27 Z"/>
+  </g>
+  <!-- Spiral body (indigo) -->
+  <path d="M60 30.5 C73.5 30.5 82.5 40.5 82.5 55.5 C82.5 72.5 70 84 55.5 84 C43 84 34.5 75.5 34.5 64.5 C34.5 55.5 41 48.5 49.5 48.5 C57 48.5 62 53.5 62 60 C62 65.5 58.5 69 53.5 69 C50 69 47.5 66.8 47.5 63.8"
+        stroke="#341C6B" stroke-width="10.5" stroke-linecap="round" fill="none"/>
+</svg>
