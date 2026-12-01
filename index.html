@@ -1,1 +1,142 @@
-<a hrer="binary/binary.html">binary</a>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <meta http-equiv="refresh" content="3;url=https://coachingcenter1.github.io/Demo/hassan/web/">
+    <title>Redirecting | Hotel Hassan International</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #1c3045, #0b1725);
+            color: #fff;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 460px;
+            padding: 45px 30px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #d6ad62, #f5d99b);
+            color: #172435;
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 25px;
+            margin-bottom: 12px;
+            letter-spacing: 0.3px;
+        }
+
+        p {
+            color: #bac6d5;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .loader {
+            width: 42px;
+            height: 42px;
+            margin: 30px auto 18px;
+            border: 3px solid rgba(255, 255, 255, 0.15);
+            border-top-color: #e5bd75;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #d6ad62, #f2d69a);
+            color: #172435;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(214, 173, 98, 0.25);
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-size: 11px;
+            color: #78899d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <div class="logo">H</div>
+
+        <h1>Hotel Hassan International</h1>
+
+        <p>
+            আপনাকে আমাদের ওয়েবসাইটে নিয়ে যাওয়া হচ্ছে।
+            অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন।
+        </p>
+
+        <div class="loader"></div>
+
+        <p>Redirecting to website...</p>
+
+        <a class="button"
+           href="https://coachingcenter1.github.io/Demo/hassan/web/">
+            Visit Website →
+        </a>
+
+        <div class="footer">
+            © 2026 Hotel Hassan International. All Rights Reserved.
+        </div>
+    </main>
+
+    <script>
+        const destination =
+            "https://coachingcenter1.github.io/Demo/hassan/web/";
+
+        setTimeout(() => {
+            window.location.replace(destination);
+        }, 1200);
+    </script>
+
+</body>
+</html>
